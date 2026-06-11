@@ -1,0 +1,66 @@
+
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.panel {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.kart {
+    width: 320px;
+    height: 180px;
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+    position: relative;
+}
+
+.cip {
+    width: 40px;
+    height: 30px;
+    background-color: #f1c40f;
+    border-radius: 4px;
+}
+
+.nomre {
+    font-size: 20px;
+    margin-top: 30px;
+    letter-spacing: 2px;
+}
+
+.isim {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+}
+
+.tarix {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+.benovseyi {
+    background-color: #8e44ad;
+}
+
+.qara {
+    background-color: black;
+}
+
+.yasil {
+    background-color: green;
+}
+
+.mavi {
+    background-color: blue;
+}
